@@ -1,0 +1,380 @@
+@import "tailwindcss";
+
+
+@layer base {
+:root {
+--gold-deg: linear-gradient(
+90deg,
+#6b4e00 0%,
+#b8860b 20%,
+#ffd700 40%,
+#fdf4b5 50%,
+#ffd700 60%,
+#b8860b 80%,
+#6b4e00 100%
+    );
+  }
+}
+
+
+@media (pointer: fine) {
+.custom-cursor-enabled,
+.custom-cursor-enabled * {
+    cursor: none !important;
+  }
+
+
+.custom-cursor-enabled input,
+.custom-cursor-enabled textarea {
+    cursor: text !important;
+  }
+}
+
+
+.effect-title {
+  background: linear-gradient(
+90deg,
+#f1e5cd 0%,
+#f1e2c0 40%,
+#f7db90 50%,
+#f8e9bf 60%,
+#f1e4cc 100%
+  );
+
+
+  background-size: 300% 100%;
+  background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+
+  animation: effect-title-sweep 10s linear infinite;
+}
+
+
+@keyframes effect-title-sweep {
+  from {
+    background-position: 100% 50%;
+  }
+
+
+  to {
+    background-position: -100% 50%;
+  }
+}
+
+
+/* Classes utilitaires personnalisées */
+.text-gold-sweep {
+  background: linear-gradient(
+90deg,
+#f0e3c9 0%,
+#f0e0bb 40%,
+#f5d98b 50%,
+#f3e2b4 60%,
+#f1e4cc 100%
+  );
+  background-size: 300% 100%;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+  animation: sweep 10s linear infinite;
+}
+
+
+/* ===========================================
+   ANIMATIONS HERO PORTFOLIO
+=========================================== */
+
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+
+@keyframes sweep {
+  from { background-position: 300% 0; }
+  to { background-position: -300% 0; }
+}
+
+
+@keyframes professionGlow {
+  from {
+    opacity: 0.75;
+    text-shadow: 0 0 5px rgba(212, 175, 55, 0.08);
+  }
+  to {
+    opacity: 1;
+    text-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+  }
+}
+
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #ffb429;
+  }
+  to {
+    text-shadow:
+0 0 20px #6b0909,
+0 0 40px #f5b134,
+0 0 60px #490d0d;
+  }
+}
+
+
+/* Classes utilitaires pour appliquer les animations */
+.animate-custom-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+
+.animate-custom-sweep {
+  animation: sweep 10s linear infinite;
+}
+
+
+.animate-custom-profession {
+  animation: professionGlow 4s ease-in-out infinite alternate;
+}
+
+
+@keyframes glow1 {
+  0% {
+    color: #642d08;
+    text-shadow: 0 0 10px #7a2f0c, 0 0 20px #5e3e04;
+  }
+  50% {
+    color: #7c3422;
+    text-shadow: 0 0 20px #6b0909, 0 0 35px #913923, 0 0 50px #6b0909;
+  }
+  100% {
+    color: #700707;
+    text-shadow: 0 0 20px #6b0909, 0 0 40px #6d4a0a, 0 0 60px #490d0d;
+  }
+}
+
+
+.animate-custom-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes glow2 {
+
+
+    from{
+        text-shadow:0 0 10px #ffb429;
+    }
+
+
+    to{
+        text-shadow:
+0 0 20px #6b0909,
+0 0 40px #f5b134,
+0 0 60px #490d0d;
+    }
+}
+
+
+@layer utilities { .animate-glow-text {
+
+
+    transform:translateY(-4px);
+    background:linear-gradient(
+90deg,
+#3f0211,
+#5a212d,
+#855c26,
+#978445,
+#7c5822,
+#8b3145,
+#35020e
+    );
+
+
+-webkit-background-clip:text;
+    background-clip:text;
+-webkit-text-fill-color:transparent;
+
+
+    animation:glow 5s infinite alternate;
+} }
+
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+
+.btn-glass:hover {
+  transform: translateY(-4px);
+  border-color: rgba(204, 163, 83, 0.4);
+}
+
+
+/* ===========================================
+   BUTTONS STYLES HERO
+=========================================== */
+
+
+/* Bouton 1 : Glassmorphism Doré */
+.btn-gold-glass {
+  position: relative;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #f7db90;
+  background: rgba(212, 175, 55, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  backdrop-filter: blur(8px);
+-webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3), inset 0 0 10px rgba(212, 175, 55, 0.1);
+  transition: all 0.4s ease;
+  overflow: hidden;
+  text-transform: uppercase;
+}
+
+
+/* Au survol : activation du dégradé bougeant et effet néon */
+.btn-gold-glass:hover {
+  background-image: linear-gradient(
+90deg,
+#b6860f 0%,
+#b8860b 20%,
+#ffd700 40%,
+#fdf4b5 50%,
+#ffd700 60%,
+#c48f0c 80%,
+#b4850c 100%
+  );
+  background-size: 300% 100%;
+  animation: sweep 6s linear infinite;
+  color: #614b04;
+  border-color: #ffd700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 0 40px rgba(156, 127, 30, 0.3);
+  transform: translateY(-2px);
+}
+
+
+/* Bouton 2 : Minimaliste avec contours */
+.btn-gold-outline {
+  position: relative;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #e8d9bf;
+  background: transparent;
+  border: 1px solid rgba(232, 217, 191, 0.25);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+
+.btn-gold-outline:hover {
+
+
+    transform:translateY(-4px);
+    background:linear-gradient(
+90deg,
+#3f0211,
+#642533,
+#9b8437,
+#f6d878,
+#b99d3f,
+#8b3145,
+#35020e
+    );
+
+
+-webkit-background-clip:text;
+    background-clip:text;
+-webkit-text-fill-color:transparent;
+
+
+    animation:glow 2s infinite alternate;
+}
+
+
+
+.internship-highlight {
+  display: inline-block;
+  position: relative;
+  margin-top: 8px;
+  padding-bottom: 9px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #c4b3b0;
+}
+
+
+.internship-highlight strong {
+  font-weight: 600;
+  background: linear-gradient(
+90deg,
+#cca353,
+#f8e9bf,
+#e4c17e,
+#cca353
+  );
+  background-size: 200% auto;
+  background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+  animation: internship-shine 4s linear infinite;
+}
+
+
+.internship-highlight::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 65%;
+  height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+90deg,
+transparent,
+#cca353,
+#f0d18b,
+#cca353,
+transparent
+  );
+  background-size: 200% 100%;
+  animation: internship-line 4s ease-in-out infinite;
+}
+
+
+@keyframes internship-shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+
+@keyframes internship-line {
+  0%, 100% {
+    background-position: 0% center;
+    opacity: 0.5;
+  }
+  50% {
+    background-position: 100% center;
+    opacity: 1;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+.internship-highlight strong,
+.internship-highlight::after {
+    animation: none;
+  }
+}
