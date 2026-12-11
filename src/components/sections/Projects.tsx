@@ -58,7 +58,7 @@ const shouldReduceMotion = useReducedMotion();
 
 
 return (
-<section id="projects" className="relative py-24 md:py-32">
+<section id="projects" className="relative bg-[#080304] py-24 md:py-32">
 <div className="mx-auto max-w-7xl px-6">
 {/* Heading */}
 <motion.div

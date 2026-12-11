@@ -31,32 +31,43 @@ export function Header() {
   useEffect(() => {
     const ids = ['hero', 'about', 'skills', 'projects', 'contact'];
 
-    const elements = ids
-      .map((id) => document.getElementById(id))
-      .filter(Boolean) as HTMLElement[];
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort(
-            (a, b) =>
-              b.intersectionRatio - a.intersectionRatio
-          )[0];
-
-        if (visible) {
-          setActiveSection(visible.target.id);
-        }
-      },
-      {
-        rootMargin: '-25% 0px -55% 0px',
-        threshold: [0, 0.2, 0.5, 0.8],
+    const handleActiveSection = () => {
+      // Always show Home when the page is at the very top
+      if (window.scrollY < 100) {
+        setActiveSection('hero');
+        return;
       }
-    );
 
-    elements.forEach((element) => observer.observe(element));
+      const activationPoint = window.innerHeight * 0.35;
 
-    return () => observer.disconnect();
+      let currentSection = 'hero';
+
+      ids.forEach((id) => {
+        const element = document.getElementById(id);
+        if (!element) return;
+
+        const rect = element.getBoundingClientRect();
+
+        if (rect.top <= activationPoint) {
+          currentSection = id;
+        }
+      });
+
+      setActiveSection(currentSection);
+    };
+
+    handleActiveSection();
+
+    window.addEventListener('scroll', handleActiveSection, {
+      passive: true,
+    });
+
+    window.addEventListener('resize', handleActiveSection);
+
+    return () => {
+      window.removeEventListener('scroll', handleActiveSection);
+      window.removeEventListener('resize', handleActiveSection);
+    };
   }, []);
 
   const closeMenu = () => setMobileOpen(false);

@@ -21,7 +21,7 @@ transition: { duration: 0.75, ease: 'easeOut' as const },
 return (
 <section
 id="hero"
-className="relative isolate flex min-h-screen flex-col justify-center overflow-hidden bg-[#080304] px-5 pb-12 pt-28 sm:px-8"
+className="sticky top-0 z-0 isolate flex min-h-screen flex-col justify-center overflow-hidden bg-[#080304] px-5 pb-12 pt-28 sm:px-8"
 >
 {/* Background image and burgundy overlay */}
 <div
@@ -124,7 +124,7 @@ className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2"
 
 
 <span className="text-xs font-sm uppercase tracking-[0.2em] text-[#e8d9bf] sm:text-sm">
-            UI/UX Designer
+            Designer
 </span>
 </motion.div>
 

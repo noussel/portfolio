@@ -42,7 +42,7 @@ const shouldReduceMotion = useReducedMotion();
 return (
 <section
 id="contact"
-className="relative isolate overflow-hidden bg-[#090203] py-28 text-[#f8f3ed] md:py-36"
+className="relative bg-[#080304] isolate overflow-hidden bg-[#090203] py-28 text-[#f8f3ed] md:py-36"
 >
 {/* Bordeaux ambient glow */}
 <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
@@ -75,7 +75,7 @@ className="mb-16 text-center"
 
 {/* Internship availability */}
 <p className="internship-highlight">
-<span>Currently seeking a</span>{' '}
+<span>Currently looking for an</span>{' '}
 <strong>PFE Internship</strong>
 <span> · 6 months · Starting January 2027</span>
 </p>

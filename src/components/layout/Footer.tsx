@@ -14,8 +14,8 @@ export function Footer() {
     <footer className="border-t border-white/5 bg-bg-secondary/50 py-8 text-xs text-text-muted">
       <Container className="flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <p>© {new Date().getFullYear()} Noussaiba ELKHADAR. Tous droits réservés.</p>
-          <p className="mt-1 text-text-muted">Développeuse Full-Stack (PERN Stack)</p>
+          <p>© {new Date().getFullYear()} Noussaiba ELKHADAR.</p>
+          <p className="mt-1 text-text-muted">Développeuse Full-Stack</p>
         </div>
 
         <div className="flex items-center gap-4">

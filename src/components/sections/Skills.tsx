@@ -56,7 +56,7 @@ const shouldReduceMotion = useReducedMotion();
 
 
 return (
-<section id="skills" className="relative py-24 md:py-32">
+<section id="skills" className="relative bg-[#080304] py-24 md:py-32">
 <div className="mx-auto max-w-7xl px-6">
 <motion.div
 initial={shouldReduceMotion ? false : { opacity: 0, y: 25 }}

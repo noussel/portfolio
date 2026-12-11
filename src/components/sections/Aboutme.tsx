@@ -36,8 +36,9 @@ const reduceMotion = useReducedMotion();
 return (
 <section
 id="about"
-className="relative overflow-hidden py-24 sm:py-32"
+className="relative z-10 bg-[#080304] py-24 sm:py-32"
 >
+    <div className="pointer-events-none absolute -top-30 left-0 z-30 h-60 w-full bg-gradient-to-b from-transparent via-[#080304] to-[#080304] blur-l" />
 {/* Background atmosphere */}
 <div className="pointer-events-none absolute -left-40 top-1/3 h-96 w-96 rounded-full bg-[#6d0019]/15 blur-[130px]" />
 
@@ -70,9 +71,9 @@ className="aspect-[4/5] w-full object-cover transition-transform duration-700 ea
 
 
 <div className="absolute bottom-5 left-5">
-<span className="text-[10px] uppercase tracking-[0.3em] text-[#f7db90]">
+{/* <span className="text-[10px] uppercase tracking-[0.3em] text-[#f7db90]">
                   Based in Morocco
-</span>
+</span> */}
 </div>
 </div>
 </div>
