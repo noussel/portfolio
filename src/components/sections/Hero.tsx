@@ -152,7 +152,7 @@ className="mt-9 flex w-full flex-wrap items-center justify-center gap-3"
 href="#projects"
 className="group inline-flex items-center gap-2 rounded-full border border-[#cca353]/50 bg-gradient-to-r from-[#6d0019]/90 to-[#49101c]/90 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.13em] text-[#f7e7c1] shadow-lg shadow-[#6d0019]/20 transition-all duration-300 hover:-translate-y-1 hover:border-[#e4c47e] hover:shadow-[0_8px_30px_rgba(109,0,25,0.35)]"
 >
-            Explore my work
+            my work
 <ArrowUpRight
 size={15}
 className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
