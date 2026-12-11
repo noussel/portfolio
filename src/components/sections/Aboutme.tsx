@@ -71,9 +71,9 @@ className="aspect-[4/5] w-full object-cover transition-transform duration-700 ea
 
 
 <div className="absolute bottom-5 left-5">
-{/* <span className="text-[10px] uppercase tracking-[0.3em] text-[#f7db90]">
+<span className="text-[10px] uppercase tracking-[0.3em] text-[#f7db90]">
                   Based in Morocco
-</span> */}
+</span>
 </div>
 </div>
 </div>
