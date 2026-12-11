@@ -61,7 +61,7 @@ className="relative mx-auto w-full max-w-md"
 <div className="group relative overflow-hidden rounded-2xl border border-[#cca353]/20 bg-[#16080b] p-2 shadow-2xl shadow-black/40">
 <div className="relative overflow-hidden rounded-xl">
 <img
-src="/assets/photos/_ (1).jpeg"
+src="/assets/photos/__.png"
 alt="Creative visual representing Noussaiba"
 className="aspect-[4/5] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
 />
