@@ -81,7 +81,7 @@ export function Header() {
       <div
         className={`mx-auto flex max-w-6xl items-center justify-between rounded-full px-4 sm:px-5 transition-all duration-500 ${
           isScrolled
-            ? 'border border-[#cca353]/20 bg-[#100609]/85 py-2.5 shadow-2xl shadow-black/40 backdrop-blur-xl'
+            ? 'border border-[#cca353]/20 bg-[#100609]/10 py-2.5 shadow-2xl shadow-black/40 backdrop-blur-md'
             : 'py-2'
         }`}
       >
