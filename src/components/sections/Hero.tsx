@@ -161,7 +161,7 @@ className="transition-transform group-hover:translate-x-1 group-hover:-translate
 
 
 <a
-href="/cv/ELKHADARNoussaiba.pdf"
+href="public/assets/cv/ELKHADARNoussaiba.pdf"
 target="_blank"
 rel="noopener noreferrer"
 className="inline-flex items-center gap-2 rounded-full border border-[#e8d9bf]/25 bg-white/[0.03] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.13em] text-[#e8d9bf] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-[#cca353]/60 hover:bg-[#cca353]/10 hover:text-[#f7db90]"
